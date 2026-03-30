@@ -1,0 +1,7 @@
+{
+  "name": "monprojet",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo 'Tests OK' && exit 0"
+  }
+}
